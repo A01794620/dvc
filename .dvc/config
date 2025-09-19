@@ -1,0 +1,4 @@
+[core]
+    remote = storage_nish
+['remote "storage_nish"']
+    url = gdrive://1nLrTN98JzRST6o8hTYSrdIE2cR7iuAw6
