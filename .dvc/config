@@ -1,6 +1,10 @@
 [core]
-    remote = storage
+    remote = myremote
 ['remote "storage_nish"']
     url = gdrive://1nLrTN98JzRST6o8hTYSrdIE2cR7iuAw6
 ['remote "storage"']
     url = gdrive://1QuxfKGqNmKH4DjonrfW5TCV1z-YkfyBb
+    gdrive_acknowledge_abuse = true
+['remote "myremote"']
+    url = gdrive://1QuxfKGqNmKH4DjonrfW5TCV1z-YkfyBb
+    gdrive_acknowledge_abuse = true
