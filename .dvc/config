@@ -1,4 +1,6 @@
 [core]
-    remote = storage_nish
+    remote = storage
 ['remote "storage_nish"']
     url = gdrive://1nLrTN98JzRST6o8hTYSrdIE2cR7iuAw6
+['remote "storage"']
+    url = gdrive://1QuxfKGqNmKH4DjonrfW5TCV1z-YkfyBb
